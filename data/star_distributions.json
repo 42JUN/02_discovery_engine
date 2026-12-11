@@ -1,0 +1,6 @@
+{
+  "_note": "Public star histograms shown on Urban Company service pages (counts). Used to reweight sample items to the platform's real mix of happy and unhappy customers.",
+  "uc_electrician_bengaluru": {"url": "https://urbancompany.com/bangalore-electricians-prashant-nagar-vijayanagar", "5": 330000, "4": 8000, "3": 3000, "2": 2000, "1": 8000},
+  "uc_ac_hyderabad": {"url": "https://www.urbancompany.com/hyderabad-ac-service-repair-indra-reddy-alwyn-colony-miyapur", "5": 1300000, "4": 36000, "3": 15000, "2": 11000, "1": 44000},
+  "uc_cleaning_bengaluru": {"url": "https://www.urbancompany.com/bangalore-professional-home-cleaning-hongasandra", "5": 230000, "4": 8000, "3": 4000, "2": 2000, "1": 4000}
+}

@@ -1,0 +1,9 @@
+streamlit>=1.40
+anthropic>=0.40
+pandas>=2.2
+altair>=5
+scikit-learn>=1.4
+requests>=2.31
+pypdf>=4
+praw>=7.7
+# optional, off by default (see engine/sources.py): google-play-scraper
